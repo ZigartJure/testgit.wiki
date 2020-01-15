@@ -12,4 +12,6 @@ SOME REWARDS WORDPRESS HAS GOTTEN:
 * WordPress has a five star privacy rating from the Electronic Frontier Foundation.
 
 FOR MORE INFORMATION:
+
 [Wordpress website](https://wordpress.com/create/?currency=USD&utm_source=google&utm_campaign=google_wpcom_search_brand_desktop_row_en&utm_medium=paid_search&keyword=wordpress&creative=288247141199&campaignid=655562327&adgroupid=55312602867&matchtype=e&device=c&network=g&targetid=kwd-313411415&gclid=Cj0KCQiAjfvwBRCkARIsAIqSWlOxA_LqOKwQ-ZgCvOVRuLH-XnphAIaBpgB_0ZusjLFo7X7Z1F7lwfAaAuRwEALw_wcB&gclsrc=aw.ds)
+[Download Page](https://wordpress.org/download/)
